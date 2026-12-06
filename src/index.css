@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --edvanta-bg: #FAF9F6;
+    --edvanta-surface: #FFFFFF;
+    --edvanta-surface-muted: #F3F1EC;
+    --edvanta-navy: #111C35;
+    --edvanta-navy-muted: #4B556B;
+    --edvanta-border: #E5E2DA;
+    --edvanta-violet: #5B4FE9;
+    --edvanta-blue: #2563EB;
+  }
+
+  html {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: var(--edvanta-bg);
+    color: var(--edvanta-navy);
+  }
+
+  .font-mono-tabular {
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .font-urdu {
+    font-family: "Noto Nastaliq Urdu", "Plus Jakarta Sans", serif;
+    line-height: 2.1;
+  }
+}
+
+/* Safe area padding for mobile bottom navigation */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Print / Save as PDF clean worksheet layout */
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+}

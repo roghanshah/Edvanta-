@@ -1,0 +1,6 @@
+{
+  "name": "Edvanta",
+  "description": "Intelligent AI-powered learning, visual modeling, curriculum resource studio, and educator community platform for students, teachers, and educational institutions.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
